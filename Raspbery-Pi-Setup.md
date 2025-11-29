@@ -50,7 +50,7 @@ Download and install [Raspberry Pi Imager](https://www.raspberrypi.com/software/
 
 ![Flashing 1](pictures/rpi-flash1.png)
 
-Choose **Raspberry Pi OS (other)** and select **Raspberry Pi OS Lite (32-bit)**. This provides a minimal Debian-based system with lower memory footprint.
+Choose **Raspberry Pi OS (other)** and select **Raspberry Pi OS Lite (64-bit)**. This provides a minimal Debian-based system with lower memory footprint.
 
 ![Flashing 2](pictures/rpi-flash2.png)
 
@@ -67,8 +67,6 @@ Skip customisation step to set up accounts and locales on first boot.
 ![Flashing 4](pictures/rpi-flash4.png)
 
 Review the configuration and write the image to the SD card. Wait for the process to finish.
-
-![Flashing 5](pictures/rpi-flash5.png)
 
 # 2 Partitioning
 > [!TIP]  
