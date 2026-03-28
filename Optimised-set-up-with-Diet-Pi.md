@@ -30,23 +30,22 @@ This guide is build on following hardware:
 
 > [!IMPORTANT]  
 >  - Throughout this guide, the username **carplay** is used for the Raspberry Pi user account. Adjust commands accordingly if you use a different username.
-
-# 1 Flashing DietPi OS
-
-> [!WARNING]  
-> Work in progress
-
-# 2 First Boot and Configuration
+# 1 Flashing
 
 > [!WARNING]  
 > Work in progress
 
-# 3 Connect to Wi-Fi Using wpa_supplicant and systemd-networkd
+# 2 Configuration
 
 > [!WARNING]  
 > Work in progress
 
-# 4 Set Up FastCarPlay CarPlay and Android Auto Receiver
+# 3 Wpa Supplicant
+
+> [!WARNING]  
+> Work in progress
+
+# 4 FastCarPlay
 
 > [!WARNING]  
 > Work in progress
@@ -56,22 +55,22 @@ This guide is build on following hardware:
 > [!WARNING]  
 > Work in progress
 
-# 6 PipeWire Audio with Equalizer
+# 6 Pipewire
 
 > [!WARNING]  
 > Work in progress
 
-# 7 Optimize DietPi Boot on RPi
+# 7 Optimise Boot
 
 > [!WARNING]  
 > Work in progress
 
-# 8 Wi-Fi Connection and Hotspot Scripts
+# 8 Wifi Scripts
 
 > [!WARNING]  
 > Work in progress
 
-# 9 Additional Hardware: AUX TV Output, I2S Audio, External Key Provider
+# 9 Additional Hardware
 
 > [!WARNING]  
 > Work in progress
