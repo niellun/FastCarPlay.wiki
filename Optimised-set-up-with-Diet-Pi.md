@@ -9,8 +9,9 @@ Instead of Raspberry Pi OS Lite, this version uses DietPi OS. However, the previ
 
 ## Steps
 1. [Flashing DietPi Os](#1-flashing)
-2. [First boot and configuration](#2-configuration)
+2. [First boot and inital set up](#2-initial-setup)
 3. [Connect to WIFI using wpa_supplicant and systemd-networkd](#3-wpa-supplicant)
+4. [Configure DietPI](#4-configuration)
 4. [Set up FastCarPlay Carplay and Android Auto receiver](#4-fastcarplay)
 5. [Splash screen](#5-splash-screen)
 6. [Pipewire audio with equalizer](#6-pipewire)
@@ -30,17 +31,80 @@ This guide is build on following hardware:
 
 > [!IMPORTANT]  
 >  - Throughout this guide, the username **carplay** is used for the Raspberry Pi user account. Adjust commands accordingly if you use a different username.
+
 # 1 Flashing
+
+Download Diet PI https://dietpi.com/#download
+Exctract DietPi_RPi234-ARMv8-Trixie
+Blena etcher
+Select image
+Select device
+Flash
+Wait Flashing and Validation
 
 > [!WARNING]  
 > Work in progress
 
-# 2 Configuration
+# 2 Initial Setup
+
+##Initial set up
+Insert flash card, Connect display, keyboard
+Boot RPI
+login root, dietpi
+Network settings
+Ethernet off
+IPv6 off
+Onboard wifi on
+WiFi enable
+Set up country
+Scan
+Select network
+Apply
+Back
+Exit
+Reboot
+login root, dietpi
+Wait for diet pi Software Update
+select keyboard layout
+new password
+repeat password
+software update password
+repeat
+Disable serial/UART console -> yes
+Dietpi software: defaults Desktop [None], SSH Server [Dropbear], Log system [DietPi-RAMlog #1] -> Install
+Do you wish to continue as a pure minimal image -> yes
+Diet-Pi survey -> as you wish
+ip addr to get ip
+connect with
+
+> [!WARNING]  
+> Work in progress
+
+# 3 Configuration
 
 > [!WARNING]  
 > Work in progress
 
 # 3 Wpa Supplicant
+
+sudo iw dev
+wpa_passphrase WifiSSID WifiPassword | sudo tee /etc/wpa_supplicant/wpa_supplicant-wlan0.conf
+sudo nano /etc/wpa_supplicant/wpa_supplicant-wlan0.conf
+
+add 
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+country=US
+
+sudo nano /etc/systemd/network/25-wlan.network
+
+[Match] 
+Name=wlan0 
+
+[Network] 
+DHCP=yes
+# Optional DNS server 
+DNS=8.8.8.8
+
 
 > [!WARNING]  
 > Work in progress
